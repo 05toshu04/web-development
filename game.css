@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+}
+
+.boxline1{
+    display: inline-block;
+    
+}
+
+.boxline2{
+    display: inline-block;
+    
+}
+
+
+.box1{
+   border:2px solid black;
+   height: 200px;
+   width: 200px;
+   background-color: pink;
+}
+
+.box2{
+   border:2px solid black;
+   height: 200px;
+   width: 200px;
+   background-color:yellow;
+}
+
+.box3{
+      border:2px solid black;
+   height: 200px;
+   width: 200px;
+   background-color: green;
+}
+
+.box4{
+      border:2px solid black;
+   height: 200px;
+   width: 200px;
+   background-color: blue;
+}
+
+.box{
+    margin: 20px;
+    border-radius: 50px;
+}
